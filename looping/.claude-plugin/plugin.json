@@ -1,0 +1,16 @@
+{
+  "name": "looping",
+  "version": "1.0.0",
+  "description": "코딩 에이전트용 '닫힌 루프(closed-loop)' 워크플로 40종의 한국어판. 프롬프트는 1회성 명령이지만, 루프는 '트리거 → 실행 → 체크 → 반복(피드백 게이트)'을 목표 달성까지 자동으로 도는 시스템입니다. 테스트/CI/리뷰/배포/보안/문서/마이그레이션 등 각 루프를 한글 설명·실행 가이드와 함께 looping:<루프명> 스킬로 제공합니다.",
+  "author": {
+    "name": "genie",
+    "email": "hyuni2020@gmail.com"
+  },
+  "homepage": "https://loops.elorm.xyz/",
+  "keywords": [
+    "loop", "루프", "agent-loop", "closed-loop", "self-pacing",
+    "ci", "test", "tdd", "review", "deploy", "security", "docs", "migration",
+    "automation", "korean", "한국어"
+  ],
+  "license": "MIT"
+}

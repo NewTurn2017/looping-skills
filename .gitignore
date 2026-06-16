@@ -1,0 +1,12 @@
+# 스크랩/생성 캐시 (loops.elorm.xyz 원문 스크랩 + 빌드 스크립트, 재생성 가능)
+.firecrawl/
+
+# OS / 에디터 잡파일
+.DS_Store
+*.log
+*.swp
+.idea/
+.vscode/
+
+# 로컬 에이전트/툴링 상태 (플러그인 매니페스트 .claude-plugin/ 와는 다름 — 그건 추적함)
+.claude/

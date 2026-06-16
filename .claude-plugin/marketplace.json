@@ -1,0 +1,21 @@
+{
+  "name": "looping-marketplace",
+  "owner": {
+    "name": "genie",
+    "email": "hyuni2020@gmail.com"
+  },
+  "metadata": {
+    "description": "Looping — loops.elorm.xyz의 40개 에이전트 루프를 한국어로 옮긴 Claude Code 스킬 모음",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "looping",
+      "source": "./looping",
+      "description": "코딩 에이전트용 '닫힌 루프(closed-loop)' 워크플로 40종의 한국어판. 테스트/CI/리뷰/배포/보안/문서/마이그레이션 등 목표 달성까지 자동 반복하는 루프를 한글 설명과 함께 제공합니다.",
+      "version": "1.0.0",
+      "category": "workflow",
+      "keywords": ["loop", "루프", "agent-loop", "ci", "test", "tdd", "automation", "korean", "한국어"]
+    }
+  ]
+}
